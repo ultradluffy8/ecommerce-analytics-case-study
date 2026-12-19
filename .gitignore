@@ -1,6 +1,7 @@
+data/*.db
 data/*.csv
-data/*.parquet
-.ipynb_checkpoints/
 venv/
 __pycache__/
+*.pyc
+.ipynb_checkpoints/
 .DS_Store
